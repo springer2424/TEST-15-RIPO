@@ -143,3 +143,56 @@ main{
     border: solid 0.02px #312b2b;
 
 }
+
+/* cartisiyot<----- */
+.cartisiyot{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 100px;
+    
+    gap: 160px;
+    margin: 20px 0;
+    
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background-color: #312b2b;
+    border-radius: 8px;
+    padding: 5px;
+
+}
+.n-card{
+    display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    gap: 100px;
+    padding: 2px;
+    border-radius: 8px;
+
+}
+.level{
+    background-color: brown;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    padding: 2px;
+}
+
+.status{
+    color: aliceblue;
+}
+
+.n-text{
+    font-size:0.9rem ;
+    color: aliceblue;
+}
+
+.f-card{
+    display: flex;
+}
+
+.f-num{
+    color: #00DE38;
+}
+
+#
