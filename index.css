@@ -61,11 +61,14 @@ body {
     margin-bottom: 3.5px;
 }
 
+main{
+    margin: 0 7px;
+}
 .main-s{
     display: flex;
     background-color: #16121E;
     padding: 17px;
-    margin: 0 7px;
+    /* margin: 0 7px; */
     border-radius: 8px;
 
 }
@@ -123,4 +126,20 @@ body {
 .rining-s-r{
     color: azure;
     font-size: 0.7rem;
+}
+
+/* butons<--- */
+
+.m-buton{
+    padding: 10px 0;
+    
+}
+
+.mm-baton{
+    color: aliceblue;
+    background-color:  #16121E;
+    border-radius: 30px;
+    padding: 7px 19px;
+    border: solid 0.02px #312b2b;
+
 }
